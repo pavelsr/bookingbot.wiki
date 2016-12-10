@@ -1,3 +1,43 @@
+## Installation
+
+Production: ```cpanm --mirror-only --mirror https://stratopan.com/pavelsr/BookingBot/master BookingBot```
+
+[Stratopan link](https://stratopan.com/pavelsr/BookingBot/master)
+
+In future bot code will be published on CPAN
+
+## Architecture
+
+```
+BaseFSM.pm
+Contacts.pm
+DateTimeFactory.pm
+DumperUtils.pm
+FSMFactory.pm
+FSMUtils.pm
+Google.pm
+Groups.pm
+InstructorFSM.pm
+Instructor.pm
+Instructors.pm
+Localization.pm
+Log.pm
+RecordTimeParser.pm
+Resource.pm
+Resources.pm
+Telegram.pm
+UserFSM.pm
+```
+
+## Development
+
+For development you need a Git and [Dist::Zilla](https://metacpan.org/pod/Dist::Zilla)
+
+Dist::Zilla allows you to auto-create dependencies list, auto-generate documentation from pod lines of *.pm file into Markdown and HTML
+
+BookingBot.pm is a main module
+
+
 ## Dependency graph
 
 
